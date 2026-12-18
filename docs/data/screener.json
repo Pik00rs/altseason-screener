@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:07:40.210Z",
+  "updated_at": "2026-12-18T00:00:33.217Z",
   "source": "coinmarketcap",
   "note": "Triage, pas un prédicteur. Le tracker dit si le score vaut quelque chose.",
   "weights_mode": "appris",
@@ -13,7 +13,7 @@
   "dd_status": {
     "coingecko": true,
     "cg": 0,
-    "dd": 34
+    "dd": 37
   },
   "count": 50,
   "candidates": [
@@ -21,11 +21,11 @@
       "id": 33120,
       "symbol": "INIT",
       "name": "Initia",
-      "price": 0.2409484028560986,
-      "market_cap": 53413641.21705608,
-      "volume_24h": 86615080.7332645,
-      "pct_7d": 68.420781626428,
-      "pct_30d": 133.294129749161,
+      "price": 0.23970270565698057,
+      "market_cap": 53137494.03172479,
+      "volume_24h": 85362252.70485172,
+      "pct_7d": 69.371987726703,
+      "pct_30d": 135.905917593186,
       "float_ratio": 0.221680827031488,
       "score": 0.9112716142815895,
       "parts": {
@@ -46,25 +46,58 @@
       }
     },
     {
+      "id": 40092,
+      "symbol": "O",
+      "name": "o1.exchange",
+      "price": 1.18502487950582,
+      "market_cap": 189603980.7209312,
+      "volume_24h": 121903820.55312757,
+      "pct_7d": 83.275407692063,
+      "pct_30d": 114.355854724231,
+      "float_ratio": 0.16,
+      "score": 0.8304385277265476,
+      "parts": {
+        "float_quality": 0.16,
+        "momentum_24h": 0.0159803696873,
+        "momentum_7d": 1,
+        "momentum_30d": 1,
+        "volume_surge": 1
+      },
+      "dd": {
+        "tvl": 34157.01549621886,
+        "category": "Staking Rental",
+        "fees24h": null,
+        "liquidity_usd": null,
+        "pair_age_days": null,
+        "token_age_days": null,
+        "flags": [
+          {
+            "k": "TVL sans revenu",
+            "t": "warn"
+          }
+        ]
+      }
+    },
+    {
       "id": 6953,
       "symbol": "FRAX",
       "name": "Frax (prev. FXS)",
-      "price": 0.3490405435123782,
-      "market_cap": 40374343.17313809,
-      "volume_24h": 18295164.126057073,
-      "pct_7d": 109.210705999302,
-      "pct_30d": 83.316621408995,
+      "price": 0.33024661233357533,
+      "market_cap": 38200404.81242609,
+      "volume_24h": 19553777.822820112,
+      "pct_7d": 99.301771411011,
+      "pct_30d": 67.67405723057,
       "float_ratio": 0.808897631527496,
-      "score": 0.8678520759947387,
+      "score": 0.8095727381924744,
       "parts": {
         "float_quality": 0.808897631527496,
-        "momentum_24h": 0.8312927515984,
+        "momentum_24h": 0.5832488662455667,
         "momentum_7d": 1,
-        "momentum_30d": 0.8331662140899501,
-        "volume_surge": 0.9062767435052286
+        "momentum_30d": 0.6767405723057,
+        "volume_surge": 1
       },
       "dd": {
-        "tvl": 85593007.16111825,
+        "tvl": 85582238.87875292,
         "category": "RWA",
         "fees24h": 9429,
         "liquidity_usd": null,
@@ -82,24 +115,24 @@
       "id": 39042,
       "symbol": "POWER",
       "name": "Power Protocol",
-      "price": 0.12656406627051128,
-      "market_cap": 26578453.91680737,
-      "volume_24h": 50821477.13698382,
-      "pct_7d": 4.467790739562,
-      "pct_30d": 122.46608157582,
+      "price": 0.12514817858779953,
+      "market_cap": 26281117.503437903,
+      "volume_24h": 51470823.38880261,
+      "pct_7d": -6.188942276273,
+      "pct_30d": 117.077839516214,
       "float_ratio": 0.21,
-      "score": 0.760849405359264,
+      "score": 0.7464279209938725,
       "parts": {
         "float_quality": 0.21,
-        "momentum_24h": 0.2263176517352,
-        "momentum_7d": 0.08935581479124,
+        "momentum_24h": 0.15317227991830001,
+        "momentum_7d": 0,
         "momentum_30d": 1,
         "volume_surge": 1
       },
       "dd": {
-        "tvl": 300838212.25068206,
+        "tvl": 300583822.77975196,
         "category": "Stablecoin Issuer",
-        "fees24h": 26456,
+        "fees24h": 26405,
         "liquidity_usd": null,
         "pair_age_days": null,
         "token_age_days": null,
@@ -112,90 +145,29 @@
       }
     },
     {
-      "id": 39387,
-      "symbol": "ELSA",
-      "name": "HeyElsa",
-      "price": 0.11410465622993098,
-      "market_cap": 29170473.57100211,
-      "volume_24h": 29622722.816909116,
-      "pct_7d": 8.888555033137,
-      "pct_30d": 92.827961605526,
-      "float_ratio": 0.255646654,
-      "score": 0.758904509908227,
-      "parts": {
-        "float_quality": 0.255646654,
-        "momentum_24h": 0.41953125949956666,
-        "momentum_7d": 0.17777110066274,
-        "momentum_30d": 0.92827961605526,
-        "volume_surge": 1
-      },
-      "dd": {
-        "tvl": 0,
-        "category": "AI Agents",
-        "fees24h": null,
-        "liquidity_usd": 663100.37,
-        "pair_age_days": 331,
-        "token_age_days": null,
-        "flags": []
-      }
-    },
-    {
-      "id": 40092,
-      "symbol": "O",
-      "name": "o1.exchange",
-      "price": 1.0053929965891875,
-      "market_cap": 160862879.45427,
-      "volume_24h": 102029234.66842219,
-      "pct_7d": 54.122136981905,
-      "pct_30d": 83.323003282694,
-      "float_ratio": 0.16,
-      "score": 0.7583627639514495,
-      "parts": {
-        "float_quality": 0.16,
-        "momentum_24h": 0,
-        "momentum_7d": 1,
-        "momentum_30d": 0.8332300328269401,
-        "volume_surge": 1
-      },
-      "dd": {
-        "tvl": 33888.16859753757,
-        "category": "Staking Rental",
-        "fees24h": null,
-        "liquidity_usd": null,
-        "pair_age_days": null,
-        "token_age_days": null,
-        "flags": [
-          {
-            "k": "TVL sans revenu",
-            "t": "warn"
-          }
-        ]
-      }
-    },
-    {
       "id": 35537,
       "symbol": "JELLYJELLY",
       "name": "Jelly-My-Jelly",
-      "price": 0.06972087309435752,
-      "market_cap": 69720810.27585086,
-      "volume_24h": 21964861.74996264,
-      "pct_7d": 32.54514698899,
-      "pct_30d": 82.242012004323,
+      "price": 0.06703765260132358,
+      "market_cap": 67037592.20039859,
+      "volume_24h": 23178103.57653881,
+      "pct_7d": 28.55342975175,
+      "pct_30d": 71.093473207374,
       "float_ratio": 1,
-      "score": 0.719285270544459,
+      "score": 0.6710218925761082,
       "parts": {
         "float_quality": 1,
-        "momentum_24h": 0.1395120065777,
-        "momentum_7d": 0.6509029397798,
-        "momentum_30d": 0.8224201200432301,
-        "volume_surge": 0.6300805071845411
+        "momentum_24h": 0,
+        "momentum_7d": 0.571068595035,
+        "momentum_30d": 0.71093473207374,
+        "volume_surge": 0.691495706088352
       },
       "dd": {
         "tvl": null,
         "category": "Solana Ecosystem",
         "fees24h": null,
-        "liquidity_usd": 4255518.02,
-        "pair_age_days": 686,
+        "liquidity_usd": 4105259.01,
+        "pair_age_days": 687,
         "token_age_days": null,
         "flags": []
       }
@@ -204,25 +176,25 @@
       "id": 38417,
       "symbol": "RIVER",
       "name": "River",
-      "price": 1.1118117171657922,
-      "market_cap": 45896205.851918645,
-      "volume_24h": 15428679.476760179,
-      "pct_7d": 66.224852451515,
-      "pct_30d": 71.742902601604,
+      "price": 1.0265083244091222,
+      "market_cap": 42374834.37023693,
+      "volume_24h": 16118304.99387072,
+      "pct_7d": 59.037253891002,
+      "pct_30d": 56.653080515926,
       "float_ratio": 0.41280556,
-      "score": 0.7192533185423241,
+      "score": 0.6459397272013561,
       "parts": {
         "float_quality": 0.41280556,
-        "momentum_24h": 1,
+        "momentum_24h": 0.5404014218339667,
         "momentum_7d": 1,
-        "momentum_30d": 0.71742902601604,
-        "volume_surge": 0.6723291910682067
+        "momentum_30d": 0.56653080515926,
+        "volume_surge": 0.7607489319270039
       },
       "dd": {
-        "tvl": 11855795.45443537,
+        "tvl": 11750942.08722395,
         "category": "CeDeFi",
         "fees24h": 0,
-        "liquidity_usd": 163021.37,
+        "liquidity_usd": 159087.96,
         "pair_age_days": 451,
         "token_age_days": null,
         "flags": [
@@ -234,21 +206,49 @@
       }
     },
     {
+      "id": 39387,
+      "symbol": "ELSA",
+      "name": "HeyElsa",
+      "price": 0.10668179718416335,
+      "market_cap": 27272844.49283798,
+      "volume_24h": 28887053.09702364,
+      "pct_7d": 1.084785016092,
+      "pct_30d": 74.672778716734,
+      "float_ratio": 0.255646654,
+      "score": 0.644788667302601,
+      "parts": {
+        "float_quality": 0.255646654,
+        "momentum_24h": 0.13488092224396667,
+        "momentum_7d": 0.02169570032184,
+        "momentum_30d": 0.74672778716734,
+        "volume_surge": 1
+      },
+      "dd": {
+        "tvl": 0,
+        "category": "AI Agents",
+        "fees24h": null,
+        "liquidity_usd": 640766.3,
+        "pair_age_days": 331,
+        "token_age_days": null,
+        "flags": []
+      }
+    },
+    {
       "id": 42860,
       "symbol": "ANTB",
       "name": "Anthropic Tokenized bStocks",
-      "price": 139.34186728321978,
-      "market_cap": 24340932.27405269,
-      "volume_24h": 31257430.450841,
-      "pct_7d": 19.522877154777,
-      "pct_30d": 43.82060645045,
+      "price": 136.82816417486885,
+      "market_cap": 23964675.712991595,
+      "volume_24h": 32279918.363005605,
+      "pct_7d": 19.964177281667,
+      "pct_30d": 41.226107664636,
       "float_ratio": 1,
-      "score": 0.6358137388488265,
+      "score": 0.6223123448403469,
       "parts": {
         "float_quality": 1,
-        "momentum_24h": 0.14040542833146666,
-        "momentum_7d": 0.39045754309554,
-        "momentum_30d": 0.4382060645045,
+        "momentum_24h": 0.09564043603080001,
+        "momentum_7d": 0.39928354563333995,
+        "momentum_30d": 0.41226107664635997,
         "volume_surge": 1
       },
       "dd": {
@@ -265,19 +265,19 @@
       "id": 38963,
       "symbol": "FIGHT",
       "name": "FIGHT",
-      "price": 0.03597463694681919,
-      "market_cap": 109150533.61155292,
-      "volume_24h": 25261227.107983544,
-      "pct_7d": 15.292072713012,
-      "pct_30d": 1101.407889825043,
+      "price": 0.03697683316049217,
+      "market_cap": 112191294.01359934,
+      "volume_24h": 23060187.442814864,
+      "pct_7d": 17.773134519341,
+      "pct_30d": 1111.902530315969,
       "float_ratio": 0.3034096877,
-      "score": 0.6225535302260791,
+      "score": 0.6127058360712531,
       "parts": {
         "float_quality": 0.3034096877,
         "momentum_24h": 0,
-        "momentum_7d": 0.30584145426024,
+        "momentum_7d": 0.35546269038682,
         "momentum_30d": 1,
-        "volume_surge": 0.46286951189599673
+        "volume_surge": 0.41108693228940935
       },
       "dd": {
         "tvl": null,
@@ -290,78 +290,22 @@
       }
     },
     {
-      "id": 37070,
-      "symbol": "ICNT",
-      "name": "Impossible Cloud Network",
-      "price": 0.457556806205143,
-      "market_cap": 115764676.33556642,
-      "volume_24h": 6392677.427658265,
-      "pct_7d": 71.223286080389,
-      "pct_30d": 95.795915699721,
-      "float_ratio": 0.36143732714285715,
-      "score": 0.5918658542974793,
-      "parts": {
-        "float_quality": 0.36143732714285715,
-        "momentum_24h": 0.1592368831536,
-        "momentum_7d": 1,
-        "momentum_30d": 0.9579591569972099,
-        "volume_surge": 0.11044262602398416
-      },
-      "dd": {
-        "tvl": null,
-        "category": "Infrastructure",
-        "fees24h": null,
-        "liquidity_usd": null,
-        "pair_age_days": null,
-        "token_age_days": null,
-        "flags": []
-      }
-    },
-    {
-      "id": 28850,
-      "symbol": "NOT",
-      "name": "Notcoin",
-      "price": 0.00032749554109179926,
-      "market_cap": 32562670.70004191,
-      "volume_24h": 114470919.8663687,
-      "pct_7d": 35.833382455134,
-      "pct_30d": 7.867534352182,
-      "float_ratio": 0.9704902864596566,
-      "score": 0.5767396785634423,
-      "parts": {
-        "float_quality": 0.9704902864596566,
-        "momentum_24h": 1,
-        "momentum_7d": 0.71666764910268,
-        "momentum_30d": 0.07867534352182,
-        "volume_surge": 1
-      },
-      "dd": {
-        "tvl": null,
-        "category": "Gaming (GameFi)",
-        "fees24h": null,
-        "liquidity_usd": null,
-        "pair_age_days": null,
-        "token_age_days": null,
-        "flags": []
-      }
-    },
-    {
       "id": 33537,
       "symbol": "RALLY",
       "name": "Rally",
-      "price": 0.030703020805298555,
-      "market_cap": 367988744.44689494,
-      "volume_24h": 2400616.3627589475,
-      "pct_7d": 14.287270541914,
-      "pct_30d": 2443.110469263889,
+      "price": 0.029262426812306237,
+      "market_cap": 350722613.59609944,
+      "volume_24h": 2372819.5791200288,
+      "pct_7d": 23.867047360461,
+      "pct_30d": 2211.20716855729,
       "float_ratio": 1,
-      "score": 0.5713060480394606,
+      "score": 0.5906039700772333,
       "parts": {
         "float_quality": 1,
         "momentum_24h": 0,
-        "momentum_7d": 0.28574541083828,
+        "momentum_7d": 0.47734094720922005,
         "momentum_30d": 1,
-        "volume_surge": 0.013047227117596715
+        "volume_surge": 0.013531032714375382
       },
       "dd": {
         "tvl": null,
@@ -374,29 +318,29 @@
       }
     },
     {
-      "id": 40794,
-      "symbol": "SOXLB",
-      "name": "Semicon Bull 3X ETF Tokenized bStocks",
-      "price": 44.29160470642093,
-      "market_cap": 58179398.58561592,
-      "volume_24h": 73614041.98442258,
-      "pct_7d": 39.507657121823,
-      "pct_30d": -3.696038942893,
-      "float_ratio": 1,
-      "score": 0.5358250370396009,
+      "id": 28850,
+      "symbol": "NOT",
+      "name": "Notcoin",
+      "price": 0.0003044023961053037,
+      "market_cap": 30266534.169093553,
+      "volume_24h": 118847235.49181132,
+      "pct_7d": 30.381894555214,
+      "pct_30d": -2.357810208567,
+      "float_ratio": 0.9704902864596566,
+      "score": 0.5323996817668288,
       "parts": {
-        "float_quality": 1,
-        "momentum_24h": 0.7574629706127334,
-        "momentum_7d": 0.7901531424364601,
+        "float_quality": 0.9704902864596566,
+        "momentum_24h": 1,
+        "momentum_7d": 0.60763789110428,
         "momentum_30d": 0,
         "volume_surge": 1
       },
       "dd": {
         "tvl": null,
-        "category": null,
+        "category": "Gaming (GameFi)",
         "fees24h": null,
-        "liquidity_usd": null,
-        "pair_age_days": null,
+        "liquidity_usd": 145944.39,
+        "pair_age_days": 946,
         "token_age_days": null,
         "flags": []
       }
@@ -405,17 +349,45 @@
       "id": 6892,
       "symbol": "EGLD",
       "name": "MultiversX",
-      "price": 2.292520499265752,
-      "market_cap": 72009087.95007536,
-      "volume_24h": 46114450.8201697,
-      "pct_7d": 23.054449787435,
-      "pct_30d": -9.74814270089,
+      "price": 2.366654680289483,
+      "market_cap": 74337675.53005749,
+      "volume_24h": 52433387.68355076,
+      "pct_7d": 28.20885646055,
+      "pct_30d": -9.034589530699,
       "float_ratio": 0.9998358942264037,
-      "score": 0.51726684957793,
+      "score": 0.53139900486291,
       "parts": {
         "float_quality": 0.9998358942264037,
-        "momentum_24h": 0.9490221074833334,
-        "momentum_7d": 0.4610889957487,
+        "momentum_24h": 1,
+        "momentum_7d": 0.5641771292109999,
+        "momentum_30d": 0,
+        "volume_surge": 1
+      },
+      "dd": {
+        "tvl": null,
+        "category": "Artificial Intelligence (AI)",
+        "fees24h": null,
+        "liquidity_usd": 1238694.19,
+        "pair_age_days": 1859,
+        "token_age_days": null,
+        "flags": []
+      }
+    },
+    {
+      "id": 40794,
+      "symbol": "SOXLB",
+      "name": "Semicon Bull 3X ETF Tokenized bStocks",
+      "price": 41.308190802990865,
+      "market_cap": 54356359.89165197,
+      "volume_24h": 81621260.58969486,
+      "pct_7d": 38.281487849597,
+      "pct_30d": -23.479313549092,
+      "float_ratio": 1,
+      "score": 0.5061858804086214,
+      "parts": {
+        "float_quality": 1,
+        "momentum_24h": 0.3949720627923667,
+        "momentum_7d": 0.76562975699194,
         "momentum_30d": 0,
         "volume_surge": 1
       },
@@ -423,62 +395,29 @@
         "tvl": null,
         "category": null,
         "fees24h": null,
-        "liquidity_usd": 1223261.71,
-        "pair_age_days": 1859,
-        "token_age_days": null,
-        "flags": []
-      }
-    },
-    {
-      "id": 22691,
-      "symbol": "STRK",
-      "name": "Starknet",
-      "price": 0.04306612615643023,
-      "market_cap": 347789245.1050045,
-      "volume_24h": 160743471.6290782,
-      "pct_7d": -2.772636561685,
-      "pct_30d": 31.15488917977,
-      "float_ratio": 0.7913166579475084,
-      "score": 0.5120194651619123,
-      "parts": {
-        "float_quality": 0.7913166579475084,
-        "momentum_24h": 0.3337392776547333,
-        "momentum_7d": 0,
-        "momentum_30d": 0.3115488917977,
-        "volume_surge": 0.9243728717404505
-      },
-      "dd": {
-        "tvl": 45543135.40028322,
-        "category": "Canonical Bridge",
-        "fees24h": null,
         "liquidity_usd": null,
         "pair_age_days": null,
         "token_age_days": null,
-        "flags": [
-          {
-            "k": "TVL sans revenu",
-            "t": "warn"
-          }
-        ]
+        "flags": []
       }
     },
     {
       "id": 28368,
       "symbol": "ELMT",
       "name": "Element",
-      "price": 0.016904451627353226,
-      "market_cap": 29326351.253559586,
-      "volume_24h": 2281467.0234655365,
-      "pct_7d": 9.14093682713,
-      "pct_30d": 25675.92440301936,
+      "price": 0.016597553125497953,
+      "market_cap": 28793934.49949963,
+      "volume_24h": 2279298.183078671,
+      "pct_7d": 3.692636324,
+      "pct_30d": 30902.079523708864,
       "float_ratio": 0.0346966017,
-      "score": 0.4917364851473396,
+      "score": 0.4967656470583897,
       "parts": {
         "float_quality": 0.0346966017,
-        "momentum_24h": 0,
-        "momentum_7d": 0.1828187365426,
+        "momentum_24h": 0.20194708343556667,
+        "momentum_7d": 0.07385272648,
         "momentum_30d": 1,
-        "volume_surge": 0.1555916045429358
+        "volume_surge": 0.1583179390172107
       },
       "dd": {
         "tvl": null,
@@ -494,18 +433,18 @@
       "id": 38513,
       "symbol": "EDEN",
       "name": "OpenEden",
-      "price": 0.05931196689152664,
-      "market_cap": 23810351.00441681,
-      "volume_24h": 50597744.46827858,
-      "pct_7d": -51.945404392814,
-      "pct_30d": 33.243857714745,
+      "price": 0.05982168028391633,
+      "market_cap": 24014971.680825103,
+      "volume_24h": 45534940.37635451,
+      "pct_7d": -50.81778502172,
+      "pct_30d": 32.028456005104,
       "float_ratio": 0.40144261356165506,
-      "score": 0.4730508532336949,
+      "score": 0.47487140643941317,
       "parts": {
         "float_quality": 0.40144261356165506,
-        "momentum_24h": 0,
+        "momentum_24h": 0.09314680628923333,
         "momentum_7d": 0,
-        "momentum_30d": 0.33243857714744995,
+        "momentum_30d": 0.32028456005104,
         "volume_surge": 1
       },
       "dd": {
@@ -519,57 +458,29 @@
       }
     },
     {
-      "id": 36775,
-      "symbol": "IDOL",
-      "name": "MEET48",
-      "price": 0.02538702124530709,
-      "market_cap": 26564979.03108934,
-      "volume_24h": 20664463.471581683,
-      "pct_7d": 7.856751573055,
-      "pct_30d": 33.718763703899,
-      "float_ratio": 0.218,
-      "score": 0.46987024888768075,
+      "id": 22691,
+      "symbol": "STRK",
+      "name": "Starknet",
+      "price": 0.040635781444462116,
+      "market_cap": 328162502.97244966,
+      "volume_24h": 160396966.55137295,
+      "pct_7d": -3.399160563694,
+      "pct_30d": 21.187608395649,
+      "float_ratio": 0.7913166579475084,
+      "score": 0.47082431871701125,
       "parts": {
-        "float_quality": 0.218,
-        "momentum_24h": 0,
-        "momentum_7d": 0.1571350314611,
-        "momentum_30d": 0.33718763703899,
-        "volume_surge": 1
+        "float_quality": 0.7913166579475084,
+        "momentum_24h": 0.14651647863373332,
+        "momentum_7d": 0,
+        "momentum_30d": 0.21187608395649002,
+        "volume_surge": 0.9775459724893603
       },
       "dd": {
-        "tvl": null,
-        "category": null,
-        "fees24h": null,
-        "liquidity_usd": null,
-        "pair_age_days": null,
-        "token_age_days": null,
-        "flags": []
-      }
-    },
-    {
-      "id": 36352,
-      "symbol": "B2",
-      "name": "BSquared Network",
-      "price": 0.46539838400896705,
-      "market_cap": 31346149.55555804,
-      "volume_24h": 12729802.026265828,
-      "pct_7d": 16.519154399558,
-      "pct_30d": 24.835173270021,
-      "float_ratio": 0.3246812637082833,
-      "score": 0.4536164687802696,
-      "parts": {
-        "float_quality": 0.3246812637082833,
-        "momentum_24h": 0.6096456623548666,
-        "momentum_7d": 0.33038308799116,
-        "momentum_30d": 0.24835173270021,
-        "volume_surge": 0.8122083386161019
-      },
-      "dd": {
-        "tvl": 20660316.164612725,
+        "tvl": 45307310.60371579,
         "category": "Canonical Bridge",
         "fees24h": null,
-        "liquidity_usd": 623174.81,
-        "pair_age_days": 596,
+        "liquidity_usd": null,
+        "pair_age_days": null,
         "token_age_days": null,
         "flags": [
           {
@@ -580,144 +491,50 @@
       }
     },
     {
-      "id": 40938,
-      "symbol": "PONS",
-      "name": "Pons",
-      "price": 0.14168928461145464,
-      "market_cap": 94410501.29832795,
-      "volume_24h": 25302163.56347903,
-      "pct_7d": 30.747970066699,
-      "pct_30d": 27.103204976465,
-      "float_ratio": 1,
-      "score": 0.44803546673362493,
+      "id": 36775,
+      "symbol": "IDOL",
+      "name": "MEET48",
+      "price": 0.02509038081508591,
+      "market_cap": 26254574.484905895,
+      "volume_24h": 21126047.28473401,
+      "pct_7d": 6.76270868174,
+      "pct_30d": 31.855766123038,
+      "float_ratio": 0.218,
+      "score": 0.45976442338639145,
       "parts": {
-        "float_quality": 1,
-        "momentum_24h": 0.054053352078500004,
-        "momentum_7d": 0.61495940133398,
-        "momentum_30d": 0.27103204976465,
-        "volume_surge": 0.5360031609942768
-      },
-      "dd": {
-        "tvl": 0,
-        "category": "Launchpad",
-        "fees24h": 3456,
-        "liquidity_usd": 1505825.95,
-        "pair_age_days": 156,
-        "token_age_days": null,
-        "flags": [
-          {
-            "k": "revenu réel",
-            "t": "ok"
-          }
-        ]
-      }
-    },
-    {
-      "id": 1586,
-      "symbol": "ARK",
-      "name": "Ark",
-      "price": 0.13502616686828153,
-      "market_cap": 27158472.680068783,
-      "volume_24h": 15092643.874161374,
-      "pct_7d": 21.711664492275,
-      "pct_30d": -0.667699371768,
-      "float_ratio": 1,
-      "score": 0.44342332898454995,
-      "parts": {
-        "float_quality": 1,
+        "float_quality": 0.218,
         "momentum_24h": 0,
-        "momentum_7d": 0.43423328984549997,
-        "momentum_30d": 0,
+        "momentum_7d": 0.1352541736348,
+        "momentum_30d": 0.31855766123038,
         "volume_surge": 1
       },
       "dd": {
         "tvl": null,
         "category": null,
         "fees24h": null,
-        "liquidity_usd": 58533254.72,
-        "pair_age_days": 478,
-        "token_age_days": null,
-        "flags": []
-      }
-    },
-    {
-      "id": 42253,
-      "symbol": "CT",
-      "name": "Concrete",
-      "price": 0.14567594982366835,
-      "market_cap": 27678430.466496985,
-      "volume_24h": 15012747.742430171,
-      "pct_7d": 3.349662079643,
-      "pct_30d": 30.060764617684,
-      "float_ratio": 0.19,
-      "score": 0.44250067820805794,
-      "parts": {
-        "float_quality": 0.19,
-        "momentum_24h": 0.005108058981533333,
-        "momentum_7d": 0.06699324159286,
-        "momentum_30d": 0.30060764617684,
-        "volume_surge": 1
-      },
-      "dd": {
-        "tvl": 879872067.8926597,
-        "category": "Onchain Capital Allocator",
-        "fees24h": 2887,
         "liquidity_usd": null,
         "pair_age_days": null,
         "token_age_days": null,
-        "flags": [
-          {
-            "k": "revenu réel",
-            "t": "ok"
-          }
-        ]
-      }
-    },
-    {
-      "id": 40925,
-      "symbol": "AI",
-      "name": "Artificial Inu",
-      "price": 0.02970643314612112,
-      "market_cap": 29701605.519983448,
-      "volume_24h": 1892963.3846425128,
-      "pct_7d": 82.08970106804,
-      "pct_30d": 27.378115903598,
-      "float_ratio": 1,
-      "score": 0.4418120944967194,
-      "parts": {
-        "float_quality": 1,
-        "momentum_24h": 1,
-        "momentum_7d": 1,
-        "momentum_30d": 0.27378115903598,
-        "volume_surge": 0.12746539128121634
-      },
-      "dd": {
-        "tvl": null,
-        "category": null,
-        "fees24h": null,
-        "liquidity_usd": 1424373.92,
-        "pair_age_days": 156,
-        "token_age_days": null,
         "flags": []
       }
     },
     {
-      "id": 40215,
-      "symbol": "NVDAB",
-      "name": "NVIDIA Tokenized bStocks",
-      "price": 138.04699457847,
-      "market_cap": 183801837.24654523,
-      "volume_24h": 89338795.21862632,
-      "pct_7d": 9.396054837512,
-      "pct_30d": -9.237489938828,
-      "float_ratio": 1,
-      "score": 0.4414199278070269,
+      "id": 37070,
+      "symbol": "ICNT",
+      "name": "Impossible Cloud Network",
+      "price": 0.45036531679347985,
+      "market_cap": 113945185.43777703,
+      "volume_24h": 6609089.03650842,
+      "pct_7d": 68.708301198953,
+      "pct_30d": 62.919689746121,
+      "float_ratio": 0.36143732714285715,
+      "score": 0.44997528599684733,
       "parts": {
-        "float_quality": 1,
-        "momentum_24h": 0.40801689596866664,
-        "momentum_7d": 0.18792109675024002,
-        "momentum_30d": 0,
-        "volume_surge": 0.9721208074627725
+        "float_quality": 0.36143732714285715,
+        "momentum_24h": 0.1091387002895,
+        "momentum_7d": 1,
+        "momentum_30d": 0.62919689746121,
+        "volume_surge": 0.1160047089504716
       },
       "dd": {
         "tvl": null,
@@ -733,22 +550,22 @@
       "id": 1732,
       "symbol": "NMR",
       "name": "Numeraire",
-      "price": 8.879326274712863,
-      "market_cap": 68378684.70187548,
-      "volume_24h": 25376622.518075906,
-      "pct_7d": 18.706417254059,
-      "pct_30d": 12.944319213885,
+      "price": 8.91613668251526,
+      "market_cap": 68662157.47796163,
+      "volume_24h": 27471743.037831105,
+      "pct_7d": 20.394550188041,
+      "pct_30d": 10.639226723359,
       "float_ratio": 0.7267609797787249,
-      "score": 0.43882612308723223,
+      "score": 0.44866233522889976,
       "parts": {
         "float_quality": 0.7267609797787249,
-        "momentum_24h": 0.6835888957717666,
-        "momentum_7d": 0.37412834508118004,
-        "momentum_30d": 0.12944319213885,
-        "volume_surge": 0.7422378078407197
+        "momentum_24h": 0.6793127248463,
+        "momentum_7d": 0.40789100376082,
+        "momentum_30d": 0.10639226723359001,
+        "volume_surge": 0.800200402868164
       },
       "dd": {
-        "tvl": 1642.7950371996938,
+        "tvl": 1720.5728403662706,
         "category": "Derivatives",
         "fees24h": null,
         "liquidity_usd": null,
@@ -763,20 +580,170 @@
       }
     },
     {
+      "id": 36352,
+      "symbol": "B2",
+      "name": "BSquared Network",
+      "price": 0.4675463531570891,
+      "market_cap": 31490822.51634009,
+      "volume_24h": 12915089.216011915,
+      "pct_7d": 16.19660095554,
+      "pct_30d": 22.10256730076,
+      "float_ratio": 0.3246812637082833,
+      "score": 0.44122415703103535,
+      "parts": {
+        "float_quality": 0.3246812637082833,
+        "momentum_24h": 0.5772188333377,
+        "momentum_7d": 0.3239320191108,
+        "momentum_30d": 0.2210256730076,
+        "volume_surge": 0.820244641708579
+      },
+      "dd": {
+        "tvl": 20529220.915620122,
+        "category": "Canonical Bridge",
+        "fees24h": null,
+        "liquidity_usd": 615638.74,
+        "pair_age_days": 596,
+        "token_age_days": null,
+        "flags": [
+          {
+            "k": "TVL sans revenu",
+            "t": "warn"
+          }
+        ]
+      }
+    },
+    {
+      "id": 1586,
+      "symbol": "ARK",
+      "name": "Ark",
+      "price": 0.13391416844671125,
+      "market_cap": 26935292.827492137,
+      "volume_24h": 13054568.903263355,
+      "pct_7d": 21.886403840369,
+      "pct_30d": -2.704264672048,
+      "float_ratio": 1,
+      "score": 0.43500066113273583,
+      "parts": {
+        "float_quality": 1,
+        "momentum_24h": 0,
+        "momentum_7d": 0.43772807680737996,
+        "momentum_30d": 0,
+        "volume_surge": 0.9693281589230694
+      },
+      "dd": {
+        "tvl": null,
+        "category": null,
+        "fees24h": null,
+        "liquidity_usd": 58601201.54,
+        "pair_age_days": 478,
+        "token_age_days": null,
+        "flags": []
+      }
+    },
+    {
+      "id": 40215,
+      "symbol": "NVDAB",
+      "name": "NVIDIA Tokenized bStocks",
+      "price": 133.9788676553531,
+      "market_cap": 179135239.65007797,
+      "volume_24h": 94863794.6347335,
+      "pct_7d": 7.336164744058,
+      "pct_30d": -16.893910599761,
+      "float_ratio": 1,
+      "score": 0.432902003310521,
+      "parts": {
+        "float_quality": 1,
+        "momentum_24h": 0.24306231763206665,
+        "momentum_7d": 0.14672329488116,
+        "momentum_30d": 0,
+        "volume_surge": 1
+      },
+      "dd": {
+        "tvl": null,
+        "category": null,
+        "fees24h": null,
+        "liquidity_usd": null,
+        "pair_age_days": null,
+        "token_age_days": null,
+        "flags": []
+      }
+    },
+    {
+      "id": 42253,
+      "symbol": "CT",
+      "name": "Concrete",
+      "price": 0.14440963662444764,
+      "market_cap": 27437830.958645053,
+      "volume_24h": 18891030.714199588,
+      "pct_7d": 3.273244709199,
+      "pct_30d": 27.44288200741,
+      "float_ratio": 0.19,
+      "score": 0.43083873794989047,
+      "parts": {
+        "float_quality": 0.19,
+        "momentum_24h": 0,
+        "momentum_7d": 0.06546489418398,
+        "momentum_30d": 0.27442882007409997,
+        "volume_surge": 1
+      },
+      "dd": {
+        "tvl": 874096566.0127188,
+        "category": "Onchain Capital Allocator",
+        "fees24h": 2887,
+        "liquidity_usd": null,
+        "pair_age_days": null,
+        "token_age_days": null,
+        "flags": [
+          {
+            "k": "revenu réel",
+            "t": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "id": 40212,
+      "symbol": "MUB",
+      "name": "Micron Technology Tokenized bStocks",
+      "price": 791.4266919545083,
+      "market_cap": 43887346.29764585,
+      "volume_24h": 19789852.31110155,
+      "pct_7d": 12.066717132278,
+      "pct_30d": 7.053489620567,
+      "float_ratio": 1,
+      "score": 0.4260392223701067,
+      "parts": {
+        "float_quality": 1,
+        "momentum_24h": 0,
+        "momentum_7d": 0.24133434264556,
+        "momentum_30d": 0.07053489620567001,
+        "volume_surge": 0.9018477525109824
+      },
+      "dd": {
+        "tvl": null,
+        "category": null,
+        "fees24h": null,
+        "liquidity_usd": null,
+        "pair_age_days": null,
+        "token_age_days": null,
+        "flags": []
+      }
+    },
+    {
       "id": 3773,
       "symbol": "FET",
       "name": "Artificial Superintelligence Alliance",
-      "price": 0.09205469469996463,
-      "market_cap": 233821767.99736178,
-      "volume_24h": 194167585.03869918,
-      "pct_7d": 3.297917249792,
-      "pct_30d": -29.112297309097,
+      "price": 0.08910382473534716,
+      "market_cap": 226326467.13838848,
+      "volume_24h": 195772426.06080726,
+      "pct_7d": 3.494240786913,
+      "pct_30d": -32.991430876259,
       "float_ratio": 0.9357667806938244,
-      "score": 0.43794081581983496,
+      "score": 0.42557820709590444,
       "parts": {
         "float_quality": 0.9357667806938244,
-        "momentum_24h": 0.5155675776154001,
-        "momentum_7d": 0.06595834499584,
+        "momentum_24h": 0.34549750030643334,
+        "momentum_7d": 0.06988481573826,
         "momentum_30d": 0,
         "volume_surge": 1
       },
@@ -796,50 +763,55 @@
       }
     },
     {
-      "id": 7080,
-      "symbol": "GALA",
-      "name": "Gala",
-      "price": 0.0011290874580903887,
-      "market_cap": 59019712.61663683,
-      "volume_24h": 36662719.60118063,
-      "pct_7d": -2.375090667457,
-      "pct_30d": -16.008071077939,
-      "float_ratio": 1,
-      "score": 0.42374639608568,
+      "id": 38231,
+      "symbol": "MMT",
+      "name": "Momentum",
+      "price": 0.1354683918771555,
+      "market_cap": 27648478.87876621,
+      "volume_24h": 36707874.5023334,
+      "pct_7d": 29.259993957665,
+      "pct_30d": -6.548653203021,
+      "float_ratio": 0.204095424,
+      "score": 0.42392651021732747,
       "parts": {
-        "float_quality": 1,
-        "momentum_24h": 0.31661861447573336,
-        "momentum_7d": 0,
+        "float_quality": 0.204095424,
+        "momentum_24h": 0.7485285862133,
+        "momentum_7d": 0.5851998791533,
         "momentum_30d": 0,
         "volume_surge": 1
       },
       "dd": {
-        "tvl": null,
-        "category": null,
-        "fees24h": null,
+        "tvl": 2770085.362761905,
+        "category": "Dexs",
+        "fees24h": 1165,
         "liquidity_usd": null,
         "pair_age_days": null,
         "token_age_days": null,
-        "flags": []
+        "flags": [
+          {
+            "k": "revenu réel",
+            "t": "ok"
+          }
+        ]
       }
     },
     {
       "id": 40605,
       "symbol": "rNVDA",
       "name": "NVIDIA Tokenized Stock (Reality)",
-      "price": 138.08600980372077,
-      "market_cap": 48528556.83938086,
-      "volume_24h": 21787936.12267555,
-      "pct_7d": 9.44489105495,
-      "pct_30d": -9.461881758204,
+      "price": 133.89712312289436,
+      "market_cap": 47055975.553009845,
+      "volume_24h": 22141436.5318112,
+      "pct_7d": 7.204750476435,
+      "pct_30d": -16.949290551992,
       "float_ratio": 1,
-      "score": 0.420414915209674,
+      "score": 0.41603668949712647,
       "parts": {
         "float_quality": 1,
-        "momentum_24h": 0.40951291343656665,
-        "momentum_7d": 0.188897821099,
+        "momentum_24h": 0.24642318603263333,
+        "momentum_7d": 0.1440950095287,
         "momentum_30d": 0,
-        "volume_surge": 0.8979428831889213
+        "volume_surge": 0.9410680055657656
       },
       "dd": {
         "tvl": null,
@@ -852,88 +824,50 @@
       }
     },
     {
-      "id": 34812,
-      "symbol": "BIO",
-      "name": "Bio Protocol",
-      "price": 0.012590533904118103,
-      "market_cap": 32160883.446803052,
-      "volume_24h": 33402347.637770277,
-      "pct_7d": 2.379562555703,
-      "pct_30d": -22.234046510936,
-      "float_ratio": 0.7718689670287503,
-      "score": 0.4151640240896835,
+      "id": 40216,
+      "symbol": "SNDKB",
+      "name": "SanDisk Tokenized bStocks",
+      "price": 89.8803043666681,
+      "market_cap": 53990103.53416676,
+      "volume_24h": 30288630.082816243,
+      "pct_7d": 7.137833846325,
+      "pct_30d": -13.969715005526,
+      "float_ratio": 1,
+      "score": 0.41427566769265,
       "parts": {
-        "float_quality": 0.7718689670287503,
-        "momentum_24h": 0.48549115649333335,
-        "momentum_7d": 0.04759125111406,
+        "float_quality": 1,
+        "momentum_24h": 0,
+        "momentum_7d": 0.1427566769265,
         "momentum_30d": 0,
         "volume_surge": 1
       },
       "dd": {
-        "tvl": 1636009.704912025,
-        "category": "Launchpad",
+        "tvl": null,
+        "category": null,
         "fees24h": null,
         "liquidity_usd": null,
         "pair_age_days": null,
         "token_age_days": null,
-        "flags": [
-          {
-            "k": "TVL sans revenu",
-            "t": "warn"
-          }
-        ]
-      }
-    },
-    {
-      "id": 38408,
-      "symbol": "BARD",
-      "name": "Lombard",
-      "price": 0.07618209169386729,
-      "market_cap": 31948864.704115596,
-      "volume_24h": 18901947.42185275,
-      "pct_7d": 34.345405914034,
-      "pct_30d": -16.091862910667,
-      "float_ratio": 0.419375,
-      "score": 0.402499561828068,
-      "parts": {
-        "float_quality": 0.419375,
-        "momentum_24h": 0,
-        "momentum_7d": 0.6869081182806799,
-        "momentum_30d": 0,
-        "volume_surge": 1
-      },
-      "dd": {
-        "tvl": 202243750.44239077,
-        "category": "Restaked BTC",
-        "fees24h": -36707,
-        "liquidity_usd": null,
-        "pair_age_days": null,
-        "token_age_days": null,
-        "flags": [
-          {
-            "k": "TVL sans revenu",
-            "t": "warn"
-          }
-        ]
+        "flags": []
       }
     },
     {
       "id": 4948,
       "symbol": "CKB",
       "name": "Nervos Network",
-      "price": 0.001302751360409886,
-      "market_cap": 65272507.01170218,
-      "volume_24h": 10041643.89986981,
-      "pct_7d": -14.846934571222,
-      "pct_30d": 47.525333128779,
-      "float_ratio": 0.983054669833477,
-      "score": 0.40204844220387403,
+      "price": 0.0013569022356765441,
+      "market_cap": 67986922.21452573,
+      "volume_24h": 9982220.952898731,
+      "pct_7d": -8.792213884566,
+      "pct_30d": 49.446889575384,
+      "float_ratio": 0.9830492617805481,
+      "score": 0.4123743093649904,
       "parts": {
-        "float_quality": 0.983054669833477,
-        "momentum_24h": 0,
+        "float_quality": 0.9830492617805481,
+        "momentum_24h": 0.08230889396136667,
         "momentum_7d": 0,
-        "momentum_30d": 0.47525333128779,
-        "volume_surge": 0.3076837204389752
+        "momentum_30d": 0.49446889575384,
+        "volume_surge": 0.2936512090193129
       },
       "dd": {
         "tvl": null,
@@ -951,29 +885,57 @@
       }
     },
     {
-      "id": 38231,
-      "symbol": "MMT",
-      "name": "Momentum",
-      "price": 0.12862066192013902,
-      "market_cap": 26250888.529751427,
-      "volume_24h": 29609915.36302343,
-      "pct_7d": 23.518171542848,
-      "pct_30d": -7.897003051144,
-      "float_ratio": 0.204095424,
-      "score": 0.4010016564542185,
+      "id": 7080,
+      "symbol": "GALA",
+      "name": "Gala",
+      "price": 0.0010907692143069573,
+      "market_cap": 57016739.39650197,
+      "volume_24h": 36329787.36915342,
+      "pct_7d": -4.387195012327,
+      "pct_30d": -20.178461995317,
+      "float_ratio": 1,
+      "score": 0.4100891297627475,
       "parts": {
-        "float_quality": 0.204095424,
-        "momentum_24h": 0.5959791337669667,
-        "momentum_7d": 0.47036343085696,
+        "float_quality": 1,
+        "momentum_24h": 0.13452173016996666,
+        "momentum_7d": 0,
         "momentum_30d": 0,
         "volume_surge": 1
       },
       "dd": {
-        "tvl": 2775382.9650144475,
-        "category": "Dexs",
-        "fees24h": 1129,
+        "tvl": null,
+        "category": null,
+        "fees24h": null,
         "liquidity_usd": null,
         "pair_age_days": null,
+        "token_age_days": null,
+        "flags": []
+      }
+    },
+    {
+      "id": 40938,
+      "symbol": "PONS",
+      "name": "Pons",
+      "price": 0.13805675351139524,
+      "market_cap": 91989315.7106001,
+      "volume_24h": 25631297.98805793,
+      "pct_7d": 30.821520875405,
+      "pct_30d": 16.545324999324,
+      "float_ratio": 1,
+      "score": 0.40533899140279617,
+      "parts": {
+        "float_quality": 1,
+        "momentum_24h": 0,
+        "momentum_7d": 0.6164304175081,
+        "momentum_30d": 0.16545324999324,
+        "volume_surge": 0.5572668475694377
+      },
+      "dd": {
+        "tvl": 0,
+        "category": "Launchpad",
+        "fees24h": 3456,
+        "liquidity_usd": 1459929.54,
+        "pair_age_days": 157,
         "token_age_days": null,
         "flags": [
           {
@@ -984,27 +946,93 @@
       }
     },
     {
-      "id": 40212,
-      "symbol": "MUB",
-      "name": "Micron Technology Tokenized bStocks",
-      "price": 842.9228459550254,
-      "market_cap": 46689985.55655167,
-      "volume_24h": 12076920.585533995,
-      "pct_7d": 16.300961482854,
-      "pct_30d": 21.775451607921,
-      "float_ratio": 1,
-      "score": 0.40001600570496604,
+      "id": 34812,
+      "symbol": "BIO",
+      "name": "Bio Protocol",
+      "price": 0.012299260887077645,
+      "market_cap": 31416864.358845796,
+      "volume_24h": 32681836.368288048,
+      "pct_7d": 2.329705707882,
+      "pct_30d": -25.513245347495,
+      "float_ratio": 0.7718658375418788,
+      "score": 0.4030820224331356,
       "parts": {
-        "float_quality": 1,
-        "momentum_24h": 0.17218405368943335,
-        "momentum_7d": 0.32601922965707997,
-        "momentum_30d": 0.21775451607920998,
-        "volume_surge": 0.5173238090170849
+        "float_quality": 0.7718658375418788,
+        "momentum_24h": 0.3257320738346333,
+        "momentum_7d": 0.04659411415764,
+        "momentum_30d": 0,
+        "volume_surge": 1
       },
       "dd": {
-        "tvl": null,
-        "category": null,
+        "tvl": 1653273.7965676743,
+        "category": "Launchpad",
         "fees24h": null,
+        "liquidity_usd": null,
+        "pair_age_days": null,
+        "token_age_days": null,
+        "flags": [
+          {
+            "k": "TVL sans revenu",
+            "t": "warn"
+          }
+        ]
+      }
+    },
+    {
+      "id": 38408,
+      "symbol": "BARD",
+      "name": "Lombard",
+      "price": 0.07731507134779189,
+      "market_cap": 32424008.046480224,
+      "volume_24h": 15220454.25954645,
+      "pct_7d": 38.95868595311,
+      "pct_30d": -17.150453099832,
+      "float_ratio": 0.419375,
+      "score": 0.39423394561451247,
+      "parts": {
+        "float_quality": 0.419375,
+        "momentum_24h": 0,
+        "momentum_7d": 0.7791737190622,
+        "momentum_30d": 0,
+        "volume_surge": 0.9388385444345891
+      },
+      "dd": {
+        "tvl": 204951085.44777426,
+        "category": "Restaked BTC",
+        "fees24h": -36707,
+        "liquidity_usd": null,
+        "pair_age_days": null,
+        "token_age_days": null,
+        "flags": [
+          {
+            "k": "TVL sans revenu",
+            "t": "warn"
+          }
+        ]
+      }
+    },
+    {
+      "id": 28752,
+      "symbol": "WIF",
+      "name": "dogwifhat",
+      "price": 0.11140321385731379,
+      "market_cap": 111273563.33568113,
+      "volume_24h": 48038577.0112035,
+      "pct_7d": -3.805677314954,
+      "pct_30d": -18.176516206561,
+      "float_ratio": 1,
+      "score": 0.37979438646881913,
+      "parts": {
+        "float_quality": 1,
+        "momentum_24h": 0.25137117133799997,
+        "momentum_7d": 0,
+        "momentum_30d": 0,
+        "volume_surge": 0.8634319881764654
+      },
+      "dd": {
+        "tvl": 0,
+        "category": "Onchain Voting",
+        "fees24h": 0,
         "liquidity_usd": null,
         "pair_age_days": null,
         "token_age_days": null,
@@ -1012,48 +1040,109 @@
       }
     },
     {
-      "id": 40216,
-      "symbol": "SNDKB",
-      "name": "SanDisk Tokenized bStocks",
-      "price": 96.3052111402727,
-      "market_cap": 57461140.94165139,
-      "volume_24h": 24316097.056841142,
-      "pct_7d": 10.649103559999,
-      "pct_30d": -1.615586486544,
-      "float_ratio": 1,
-      "score": 0.38944261064345126,
+      "id": 33597,
+      "symbol": "FARTCOIN",
+      "name": "Fartcoin",
+      "price": 0.0679486284681699,
+      "market_cap": 67948509.96576186,
+      "volume_24h": 24513005.53658677,
+      "pct_7d": 19.482747871729,
+      "pct_30d": -26.239780289756,
+      "float_ratio": 0.999998256,
+      "score": 0.3792396508725785,
       "parts": {
-        "float_quality": 1,
-        "momentum_24h": 0.16118020224840002,
-        "momentum_7d": 0.21298207119998,
+        "float_quality": 0.999998256,
+        "momentum_24h": 0.26560622208213336,
+        "momentum_7d": 0.38965495743458,
         "momentum_30d": 0,
-        "volume_surge": 0.8463492599818996
+        "volume_surge": 0.7215170884229388
       },
       "dd": {
         "tvl": null,
         "category": null,
         "fees24h": null,
+        "liquidity_usd": 3821195.06,
+        "pair_age_days": 790,
+        "token_age_days": null,
+        "flags": []
+      }
+    },
+    {
+      "id": 40536,
+      "symbol": "MSTRB",
+      "name": "Strategy Tokenized bStocks",
+      "price": 56.312456939162686,
+      "market_cap": 59306046.52738575,
+      "volume_24h": 26452935.12246828,
+      "pct_7d": -11.101279445111,
+      "pct_30d": -43.771351630547,
+      "float_ratio": 1,
+      "score": 0.3781080351755586,
+      "parts": {
+        "float_quality": 1,
+        "momentum_24h": 0.11963356486886667,
+        "momentum_7d": 0,
+        "momentum_30d": 0,
+        "volume_surge": 0.8920822301062713
+      },
+      "dd": {
+        "tvl": null,
+        "category": null,
+        "fees24h": null,
+        "liquidity_usd": 151305,
+        "pair_age_days": 129,
+        "token_age_days": null,
+        "flags": []
+      }
+    },
+    {
+      "id": 32372,
+      "symbol": "XUSD",
+      "name": "StraitsX USD",
+      "price": 0.9998640997633422,
+      "market_cap": 37126758.12000253,
+      "volume_24h": 17065288.59526082,
+      "pct_7d": -0.009375722698,
+      "pct_30d": 0.015974836332,
+      "float_ratio": 1,
+      "score": 0.3769898387095515,
+      "parts": {
+        "float_quality": 1,
+        "momentum_24h": 0.0000339034143,
+        "momentum_7d": 0,
+        "momentum_30d": 0.00015974836331999998,
+        "volume_surge": 0.9192986115352028
+      },
+      "dd": {
+        "tvl": 22385.412778929982,
+        "category": "Algo-Stables",
+        "fees24h": null,
         "liquidity_usd": null,
         "pair_age_days": null,
         "token_age_days": null,
-        "flags": []
+        "flags": [
+          {
+            "k": "TVL sans revenu",
+            "t": "warn"
+          }
+        ]
       }
     },
     {
       "id": 24647,
       "symbol": "BERA",
       "name": "Berachain",
-      "price": 0.06493924644471791,
-      "market_cap": 24779054.095104,
-      "volume_24h": 88965082.9943083,
-      "pct_7d": 2.946048663745,
-      "pct_30d": -22.708946776152,
-      "float_ratio": 0.6723522142495396,
-      "score": 0.38927489489858746,
+      "price": 0.06296726777848122,
+      "market_cap": 24027338.633115817,
+      "volume_24h": 83755549.49272156,
+      "pct_7d": 1.904487741181,
+      "pct_30d": -27.725749128455,
+      "float_ratio": 0.6723580591747716,
+      "score": 0.37480004011658347,
       "parts": {
-        "float_quality": 0.6723522142495396,
-        "momentum_24h": 0.27646193528866664,
-        "momentum_7d": 0.0589209732749,
+        "float_quality": 0.6723580591747716,
+        "momentum_24h": 0.1112299451773,
+        "momentum_7d": 0.03808975482362,
         "momentum_30d": 0,
         "volume_surge": 1
       },
@@ -1068,56 +1157,28 @@
       }
     },
     {
-      "id": 33597,
-      "symbol": "FARTCOIN",
-      "name": "Fartcoin",
-      "price": 0.06799451426670038,
-      "market_cap": 67994395.6842675,
-      "volume_24h": 25544525.310631387,
-      "pct_7d": 17.619773921804,
-      "pct_30d": -23.867944082872,
-      "float_ratio": 0.999998256,
-      "score": 0.3882349772390834,
-      "parts": {
-        "float_quality": 0.999998256,
-        "momentum_24h": 0.32137841503883335,
-        "momentum_7d": 0.35239547843608,
-        "momentum_30d": 0,
-        "volume_surge": 0.7513714932991709
-      },
-      "dd": {
-        "tvl": null,
-        "category": null,
-        "fees24h": null,
-        "liquidity_usd": 3872845.58,
-        "pair_age_days": 790,
-        "token_age_days": null,
-        "flags": []
-      }
-    },
-    {
       "id": 29587,
       "symbol": "W",
       "name": "Wormhole",
-      "price": 0.0068952668043920804,
-      "market_cap": 47900221.023602195,
-      "volume_24h": 155129279.6019248,
-      "pct_7d": -2.873787926946,
-      "pct_30d": -19.735412357144,
+      "price": 0.00659832419164134,
+      "market_cap": 45837412.26136165,
+      "volume_24h": 151094205.5482853,
+      "pct_7d": -7.008050653156,
+      "pct_30d": -25.794395280353,
       "float_ratio": 0.6946826335,
-      "score": 0.3848519337148425,
+      "score": 0.37300906749734747,
       "parts": {
         "float_quality": 0.6946826335,
-        "momentum_24h": 0.26210817994456664,
+        "momentum_24h": 0.10420329704463334,
         "momentum_7d": 0,
         "momentum_30d": 0,
         "volume_surge": 1
       },
       "dd": {
-        "tvl": 880630546.3227155,
+        "tvl": 871086063.5565716,
         "category": "Bridge",
         "fees24h": 189,
-        "liquidity_usd": 91769.92,
+        "liquidity_usd": 90035.64,
         "pair_age_days": 637,
         "token_age_days": null,
         "flags": [
@@ -1133,27 +1194,93 @@
       }
     },
     {
+      "id": 29835,
+      "symbol": "IO",
+      "name": "io.net",
+      "price": 0.06995922049871846,
+      "market_cap": 31135996.73393626,
+      "volume_24h": 82774016.50330022,
+      "pct_7d": 1.378902684455,
+      "pct_30d": -29.995128513653,
+      "float_ratio": 0.5586679598879764,
+      "score": 0.3598770976305193,
+      "parts": {
+        "float_quality": 0.5586679598879764,
+        "momentum_24h": 0.09908193112506666,
+        "momentum_7d": 0.0275780536891,
+        "momentum_30d": 0,
+        "volume_surge": 1
+      },
+      "dd": {
+        "tvl": null,
+        "category": null,
+        "fees24h": null,
+        "liquidity_usd": 20433.62,
+        "pair_age_days": 919,
+        "token_age_days": null,
+        "flags": [
+          {
+            "k": "liquidité faible",
+            "t": "bad"
+          }
+        ]
+      }
+    },
+    {
+      "id": 38337,
+      "symbol": "0G",
+      "name": "0G",
+      "price": 0.07193820767182176,
+      "market_cap": 43168223.85994238,
+      "volume_24h": 87243222.91112928,
+      "pct_7d": -6.562683963448,
+      "pct_30d": -45.056173974646,
+      "float_ratio": 0.5505262972568807,
+      "score": 0.3596621375753569,
+      "parts": {
+        "float_quality": 0.5505262972568807,
+        "momentum_24h": 0.14536186250763333,
+        "momentum_7d": 0,
+        "momentum_30d": 0,
+        "volume_surge": 1
+      },
+      "dd": {
+        "tvl": null,
+        "category": null,
+        "fees24h": null,
+        "liquidity_usd": 2641.39,
+        "pair_age_days": 451,
+        "token_age_days": null,
+        "flags": [
+          {
+            "k": "liquidité faible",
+            "t": "bad"
+          }
+        ]
+      }
+    },
+    {
       "id": 2777,
       "symbol": "IOTX",
       "name": "IoTeX",
-      "price": 0.0032375315694871906,
-      "market_cap": 30566728.56999015,
-      "volume_24h": 5987921.25306214,
-      "pct_7d": -18.157983063828,
-      "pct_30d": 32.942789920373,
+      "price": 0.003213509249942924,
+      "market_cap": 30339924.999006756,
+      "volume_24h": 5846579.782693848,
+      "pct_7d": -19.287625720393,
+      "pct_30d": 28.746025659486,
       "float_ratio": 0.9999999995000584,
-      "score": 0.3830671276609672,
+      "score": 0.35521358232839795,
       "parts": {
         "float_quality": 0.9999999995000584,
-        "momentum_24h": 0.2267647763152333,
+        "momentum_24h": 0.11756181417806667,
         "momentum_7d": 0,
-        "momentum_30d": 0.32942789920373,
-        "volume_surge": 0.3917933997647999
+        "momentum_30d": 0.28746025659486,
+        "volume_surge": 0.3854050254168558
       },
       "dd": {
         "tvl": 0,
         "category": "Chain",
-        "fees24h": 4.89,
+        "fees24h": 6.57,
         "liquidity_usd": 137368363.53,
         "pair_age_days": 8,
         "token_age_days": null,
@@ -1166,151 +1293,57 @@
       }
     },
     {
-      "id": 32372,
-      "symbol": "XUSD",
-      "name": "StraitsX USD",
-      "price": 0.9998216519858583,
-      "market_cap": 37125181.95743428,
-      "volume_24h": 17434188.12628349,
-      "pct_7d": -0.008287129871,
-      "pct_30d": 0.026387372784,
-      "float_ratio": 1,
-      "score": 0.3827264690780674,
+      "id": 1214,
+      "symbol": "LSK",
+      "name": "Lisk",
+      "price": 0.12978699237029565,
+      "market_cap": 25105213.36288171,
+      "volume_24h": 10338577.21925941,
+      "pct_7d": 17.348319767769,
+      "pct_30d": -10.228133426459,
+      "float_ratio": 0.6562185840471204,
+      "score": 0.35125554817148236,
       "parts": {
-        "float_quality": 1,
-        "momentum_24h": 0,
-        "momentum_7d": 0,
-        "momentum_30d": 0.00026387372784,
-        "volume_surge": 0.9392109186843897
-      },
-      "dd": {
-        "tvl": 22427.53207529531,
-        "category": "Algo-Stables",
-        "fees24h": null,
-        "liquidity_usd": null,
-        "pair_age_days": null,
-        "token_age_days": null,
-        "flags": [
-          {
-            "k": "TVL sans revenu",
-            "t": "warn"
-          }
-        ]
-      }
-    },
-    {
-      "id": 38868,
-      "symbol": "SENT",
-      "name": "Sentient",
-      "price": 0.028146510721563656,
-      "market_cap": 203721035.69432473,
-      "volume_24h": 25255777.310854603,
-      "pct_7d": 17.874240109455,
-      "pct_30d": 51.851666566918,
-      "float_ratio": 0.21064999999362044,
-      "score": 0.37862668394727644,
-      "parts": {
-        "float_quality": 0.21064999999362044,
-        "momentum_24h": 0.36776442194716663,
-        "momentum_7d": 0.35748480218909995,
-        "momentum_30d": 0.51851666566918,
-        "volume_surge": 0.24794471739040133
+        "float_quality": 0.6562185840471204,
+        "momentum_24h": 0.08259581207576666,
+        "momentum_7d": 0.34696639535538,
+        "momentum_30d": 0,
+        "volume_surge": 0.823619944576539
       },
       "dd": {
         "tvl": null,
         "category": null,
         "fees24h": null,
-        "liquidity_usd": null,
-        "pair_age_days": null,
+        "liquidity_usd": 259008.12,
+        "pair_age_days": 577,
         "token_age_days": null,
         "flags": []
       }
     },
     {
-      "id": 42022,
-      "symbol": "STONK",
-      "name": "STONK (stonkfun.xyz)",
-      "price": 0.05962564292265283,
-      "market_cap": 44998590.508266725,
-      "volume_24h": 5600159.603387816,
-      "pct_7d": -0.733241391894,
-      "pct_30d": 34.171307535359,
+      "id": 26081,
+      "symbol": "FDUSD",
+      "name": "First Digital USD",
+      "price": 0.9967082519405984,
+      "market_cap": 253694567.70592773,
+      "volume_24h": 104670725.41081774,
+      "pct_7d": -0.137419996017,
+      "pct_30d": 0.103597492464,
       "float_ratio": 1,
-      "score": 0.37858229495153595,
+      "score": 0.350938491090833,
       "parts": {
         "float_quality": 1,
-        "momentum_24h": 0.6422367634927001,
+        "momentum_24h": 0.0066565146591,
         "momentum_7d": 0,
-        "momentum_30d": 0.34171307535358997,
-        "volume_surge": 0.24890377854653054
-      },
-      "dd": {
-        "tvl": 0,
-        "category": "Launchpad",
-        "fees24h": 39510,
-        "liquidity_usd": 5714269.55,
-        "pair_age_days": 84,
-        "token_age_days": null,
-        "flags": [
-          {
-            "k": "revenu réel",
-            "t": "ok"
-          }
-        ]
-      }
-    },
-    {
-      "id": 28752,
-      "symbol": "WIF",
-      "name": "dogwifhat",
-      "price": 0.11589130942068138,
-      "market_cap": 115756435.67536472,
-      "volume_24h": 46851067.46099206,
-      "pct_7d": -1.85203905201,
-      "pct_30d": -12.837694700864,
-      "float_ratio": 1,
-      "score": 0.375549836469519,
-      "parts": {
-        "float_quality": 1,
-        "momentum_24h": 0.4005267569745,
-        "momentum_7d": 0,
-        "momentum_30d": 0,
-        "volume_surge": 0.8094766772602502
-      },
-      "dd": {
-        "tvl": 0,
-        "category": "Onchain Voting",
-        "fees24h": 0,
-        "liquidity_usd": 3279175.46,
-        "pair_age_days": 1123,
-        "token_age_days": null,
-        "flags": []
-      }
-    },
-    {
-      "id": 38337,
-      "symbol": "0G",
-      "name": "0G",
-      "price": 0.07492666623793844,
-      "market_cap": 44961519.141454086,
-      "volume_24h": 85447547.17187925,
-      "pct_7d": -5.131009667823,
-      "pct_30d": -40.592238923666,
-      "float_ratio": 0.5505262972568807,
-      "score": 0.3745232389207319,
-      "parts": {
-        "float_quality": 0.5505262972568807,
-        "momentum_24h": 0.3435098804459667,
-        "momentum_7d": 0,
-        "momentum_30d": 0,
-        "volume_surge": 1
+        "momentum_30d": 0.00103597492464,
+        "volume_surge": 0.8251711998196802
       },
       "dd": {
         "tvl": null,
         "category": null,
         "fees24h": null,
-        "liquidity_usd": 2668.77,
-        "pair_age_days": 451,
+        "liquidity_usd": 76006.58,
+        "pair_age_days": 1089,
         "token_age_days": null,
         "flags": [
           {
@@ -1321,115 +1354,119 @@
       }
     },
     {
-      "id": 40986,
-      "symbol": "MOW",
-      "name": "MowCat",
-      "price": 0.2851487406071342,
-      "market_cap": 285148740.6071342,
-      "volume_24h": 3410515.449333567,
-      "pct_7d": 0.67951183474,
-      "pct_30d": 49.587540711747,
+      "id": 36645,
+      "symbol": "XPL",
+      "name": "Plasma",
+      "price": 0.024762752146027057,
+      "market_cap": 123538619.03962415,
+      "volume_24h": 57589160.92336483,
+      "pct_7d": 4.919091655536,
+      "pct_30d": -46.593302941228,
+      "float_ratio": 0.49888888888889,
+      "score": 0.3500574262731971,
+      "parts": {
+        "float_quality": 0.49888888888889,
+        "momentum_24h": 0.2226739410387,
+        "momentum_7d": 0.09838183311071999,
+        "momentum_30d": 0,
+        "volume_surge": 0.9323264477303815
+      },
+      "dd": {
+        "tvl": 0,
+        "category": "Chain",
+        "fees24h": 40,
+        "liquidity_usd": 52012105.99,
+        "pair_age_days": 196,
+        "token_age_days": null,
+        "flags": []
+      }
+    },
+    {
+      "id": 4206,
+      "symbol": "WIN",
+      "name": "WINkLink",
+      "price": 0.00006291833580913534,
+      "market_cap": 58284053.674381055,
+      "volume_24h": 15455917.03835684,
+      "pct_7d": 14.803647978252,
+      "pct_30d": 10.458505613103,
       "float_ratio": 1,
-      "score": 0.3721491238567604,
+      "score": 0.34829721747212294,
       "parts": {
         "float_quality": 1,
-        "momentum_24h": 0.5226887776526666,
-        "momentum_7d": 0.013590236694799999,
-        "momentum_30d": 0.49587540711747,
-        "volume_surge": 0.023920957476943096
+        "momentum_24h": 0.1140909869696,
+        "momentum_7d": 0.29607295956504,
+        "momentum_30d": 0.10458505613103,
+        "volume_surge": 0.5303652050252139
       },
       "dd": {
         "tvl": null,
         "category": null,
         "fees24h": null,
-        "liquidity_usd": null,
-        "pair_age_days": null,
+        "liquidity_usd": 2501081.75,
+        "pair_age_days": 1787,
         "token_age_days": null,
         "flags": []
       }
     },
     {
-      "id": 40536,
-      "symbol": "MSTRB",
-      "name": "Strategy Tokenized bStocks",
-      "price": 58.54193056295168,
-      "market_cap": 61558630.630216934,
-      "volume_24h": 24828675.96369269,
-      "pct_7d": -9.084060315592,
-      "pct_30d": -39.677765751341,
-      "float_ratio": 1,
-      "score": 0.36676567633341384,
+      "id": 34083,
+      "symbol": "ZEREBRO",
+      "name": "Zerebro",
+      "price": 0.02462690799527639,
+      "market_cap": 24625535.618260473,
+      "volume_24h": 5546647.326743248,
+      "pct_7d": 9.913873249432,
+      "pct_30d": 12.743995522286,
+      "float_ratio": 0.9999997700964252,
+      "score": 0.34650576883065315,
       "parts": {
-        "float_quality": 1,
-        "momentum_24h": 0.29411662567790003,
-        "momentum_7d": 0,
-        "momentum_30d": 0,
-        "volume_surge": 0.8066675853411587
+        "float_quality": 0.9999997700964252,
+        "momentum_24h": 0.3957197430996,
+        "momentum_7d": 0.19827746498864,
+        "momentum_30d": 0.12743995522286,
+        "volume_surge": 0.4504793246105287
       },
       "dd": {
         "tvl": null,
         "category": null,
         "fees24h": null,
-        "liquidity_usd": 155858.38,
-        "pair_age_days": 129,
+        "liquidity_usd": 2068940.9,
+        "pair_age_days": 780,
         "token_age_days": null,
         "flags": []
       }
     },
     {
-      "id": 41912,
-      "symbol": "DGAI",
-      "name": "DGrid AI",
-      "price": 0.8207684982126264,
-      "market_cap": 136353476.31263256,
-      "volume_24h": 56220782.66619837,
-      "pct_7d": 7.351980090088,
-      "pct_30d": 20.626744013304,
-      "float_ratio": 0.166129032254,
-      "score": 0.3647638939622604,
+      "id": 21533,
+      "symbol": "LISTA",
+      "name": "Lista DAO",
+      "price": 0.09220023587602282,
+      "market_cap": 43774846.21407941,
+      "volume_24h": 4128725.2554409895,
+      "pct_7d": 23.624435256129,
+      "pct_30d": 33.36535264765,
+      "float_ratio": 0.5967659914419059,
+      "score": 0.3461174621166687,
       "parts": {
-        "float_quality": 0.166129032254,
-        "momentum_24h": 0.10150062547510001,
-        "momentum_7d": 0.14703960180176,
-        "momentum_30d": 0.20626744013304,
-        "volume_surge": 0.824632920062776
+        "float_quality": 0.5967659914419059,
+        "momentum_24h": 0.46780033128946663,
+        "momentum_7d": 0.47248870512258,
+        "momentum_30d": 0.3336535264765,
+        "volume_surge": 0.18863459783500314
       },
       "dd": {
-        "tvl": null,
-        "category": null,
-        "fees24h": null,
-        "liquidity_usd": 2910197.73,
-        "pair_age_days": 115,
-        "token_age_days": null,
-        "flags": []
-      }
-    },
-    {
-      "id": 29835,
-      "symbol": "IO",
-      "name": "io.net",
-      "price": 0.07094567180322432,
-      "market_cap": 31575025.990928113,
-      "volume_24h": 82178868.60187846,
-      "pct_7d": -1.167292921665,
-      "pct_30d": -26.044070414271,
-      "float_ratio": 0.558667927327309,
-      "score": 0.3608411029429782,
-      "parts": {
-        "float_quality": 0.558667927327309,
-        "momentum_24h": 0.14870612303553335,
-        "momentum_7d": 0,
-        "momentum_30d": 0,
-        "volume_surge": 1
-      },
-      "dd": {
-        "tvl": null,
-        "category": null,
-        "fees24h": null,
-        "liquidity_usd": 10038.79,
-        "pair_age_days": 854,
+        "tvl": 630314192.2522575,
+        "category": "Lending",
+        "fees24h": 11624,
+        "liquidity_usd": 85033.26,
+        "pair_age_days": 23,
         "token_age_days": null,
         "flags": [
+          {
+            "k": "revenu réel",
+            "t": "ok"
+          },
           {
             "k": "liquidité faible",
             "t": "bad"
@@ -1441,26 +1478,26 @@
       "id": 6748,
       "symbol": "CFG",
       "name": "Centrifuge",
-      "price": 0.05484771996719177,
-      "market_cap": 31655419.717647895,
-      "volume_24h": 11396504.35243315,
-      "pct_7d": 20.280924087497,
-      "pct_30d": -25.139295936678,
+      "price": 0.05374157170957145,
+      "market_cap": 31017005.078245174,
+      "volume_24h": 10589666.969636152,
+      "pct_7d": 19.761673047586,
+      "pct_30d": -28.847440599071,
       "float_ratio": 0.8278549500900916,
-      "score": 0.36084017450880945,
+      "score": 0.34310245535715844,
       "parts": {
         "float_quality": 0.8278549500900916,
-        "momentum_24h": 0.2663048660949,
-        "momentum_7d": 0.40561848174994,
+        "momentum_24h": 0.18552447176816667,
+        "momentum_7d": 0.39523346095172,
         "momentum_30d": 0,
-        "volume_surge": 0.7200349547777185
+        "volume_surge": 0.6828297537381243
       },
       "dd": {
         "tvl": 0,
         "category": "RWA",
         "fees24h": null,
         "liquidity_usd": 291372.39,
-        "pair_age_days": 1,
+        "pair_age_days": 2,
         "token_age_days": null,
         "flags": [
           {
@@ -1471,57 +1508,29 @@
       }
     },
     {
-      "id": 4206,
-      "symbol": "WIN",
-      "name": "WINkLink",
-      "price": 0.00006290981222817896,
-      "market_cap": 62513597.05563941,
-      "volume_24h": 17030043.682338707,
-      "pct_7d": 17.269928832247,
-      "pct_30d": 10.408847729832,
-      "float_ratio": 1.0727130838073737,
-      "score": 0.3588492695829575,
+      "id": 41912,
+      "symbol": "DGAI",
+      "name": "DGrid AI",
+      "price": 0.8190578565477445,
+      "market_cap": 136069289.06831235,
+      "volume_24h": 50064555.813452646,
+      "pct_7d": 8.174789300844,
+      "pct_30d": 18.953894283113,
+      "float_ratio": 0.166129032254,
+      "score": 0.3339425686293634,
       "parts": {
-        "float_quality": 1,
-        "momentum_24h": 0.13662332637330002,
-        "momentum_7d": 0.34539857664494,
-        "momentum_30d": 0.10408847729832,
-        "volume_surge": 0.5448428656946852
+        "float_quality": 0.166129032254,
+        "momentum_24h": 0.1018909582115,
+        "momentum_7d": 0.16349578601687997,
+        "momentum_30d": 0.18953894283113001,
+        "volume_surge": 0.7358685586770163
       },
       "dd": {
         "tvl": null,
         "category": null,
         "fees24h": null,
-        "liquidity_usd": 2501043.3,
-        "pair_age_days": 1787,
-        "token_age_days": null,
-        "flags": []
-      }
-    },
-    {
-      "id": 34083,
-      "symbol": "ZEREBRO",
-      "name": "Zerebro",
-      "price": 0.02427202968791227,
-      "market_cap": 24270678.906841513,
-      "volume_24h": 5598986.543352227,
-      "pct_7d": 7.550775711767,
-      "pct_30d": 13.798155419067,
-      "float_ratio": 0.9999997700964423,
-      "score": 0.35052161296293993,
-      "parts": {
-        "float_quality": 0.9999997700964423,
-        "momentum_24h": 0.41098177472396663,
-        "momentum_7d": 0.15101551423534,
-        "momentum_30d": 0.13798155419066999,
-        "volume_surge": 0.4613786507450323
-      },
-      "dd": {
-        "tvl": null,
-        "category": null,
-        "fees24h": null,
-        "liquidity_usd": 2089922.3,
-        "pair_age_days": 780,
+        "liquidity_usd": 2909707.29,
+        "pair_age_days": 115,
         "token_age_days": null,
         "flags": []
       }
